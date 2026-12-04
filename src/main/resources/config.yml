@@ -1,0 +1,31 @@
+# 允许持有 nodemctextfx.chat 权限的玩家在聊天中使用 <fx:...>。
+# 玩家消息只识别 fx 标签，仍由原来的聊天插件决定频道和接收人。
+chat:
+  enabled: false
+
+effects:
+  # 停用指定效果。标签内文字会显示为该效果的静态颜色。
+  disabled: []
+  # 可按效果 ID 改静态颜色，例如 tremor: '#9d2430'。
+  static-colors: {}
+
+resource-pack:
+  # manual 由玩家自行加载，加载后用 /textfx motion on 确认。
+  # hosted 使用下面配置的 URL。external 由 CraftEngine 或其他插件下发。
+  mode: manual
+  send-on-join: false
+  # hosted 模式下，为不同客户端分配对应的公开资源包 URL。
+  # 每项可以只写 url，或额外填写实际分发文件的 sha1。
+  bundles:
+    modern:
+      url: ''
+      sha1: ''
+  # external 模式只认可该资源包 UUID。留空时等玩家用 motion on 确认。
+  external-id: ''
+
+integrations:
+  # 为 CraftEngine 的物品名称、介绍等 MiniMessage 字段注册 fx 标签。
+  # 这些字段可能由全部玩家共享。仅在统一分发特效资源包后启用。
+  craft-engine: false
+  # 为先展开占位符、再解析 MiniMessage 的插件输出特效色标签。
+  placeholder-api: true

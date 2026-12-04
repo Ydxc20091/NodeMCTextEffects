@@ -1,0 +1,21 @@
+name: NodeMCTextEffects
+version: ${project.version}
+main: cc.nodemc.textfx.TextEffectsPlugin
+api-version: '1.16'
+folia-supported: true
+softdepend: [CraftEngine, PlaceholderAPI, ViaVersion]
+description: 客户端文字特效和 MiniMessage 标签
+commands:
+  textfx:
+    description: 查看、预览和配置文字特效
+    usage: /textfx
+permissions:
+  nodemctextfx.preview:
+    description: 查看并预览文字特效
+    default: true
+  nodemctextfx.chat:
+    description: 在聊天中使用已启用的文字特效
+    default: op
+  nodemctextfx.admin:
+    description: 重载配置或导出兼容标签
+    default: op

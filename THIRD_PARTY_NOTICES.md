@@ -1,0 +1,5 @@
+# Third-party notices
+
+- The build-time compiler under `tools/rp-engine/` uses RP Engine's `TextEffectGlsl`, `TextEffectPresets`, and `TextEffectShaders` from the [RP Engine CE fork at 32cc7fb8](https://github.com/Ydxc20091/rp-engine-ce/tree/32cc7fb852034f0b81c6b6cba82bcf4a83a2d230), derived from [ResourcePack AI's RP Engine](https://github.com/resourcepack-ai/rp-engine). The engine source retains its GPL-3.0-or-later license. The offscreen glyph fixture and overlay range checks are adapted from the same fork's `integration/shaders/check_matrix.py`.
+- The `text-effects/` data comes from that revision's Studio-generated text effect linker output and retains its original provenance. The shader templates include Minecraft renderer code and imports. ResourcePack AI Studio and Minecraft material retains its respective original ownership and terms.
+- The checks obtain Minecraft client archives directly from Mojang and verify their published SHA-1 values before use. The Maven build obtains Adventure, Gson, and other libraries through their original distribution channels.
